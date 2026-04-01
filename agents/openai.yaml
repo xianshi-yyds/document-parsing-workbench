@@ -1,0 +1,7 @@
+interface:
+  display_name: "文档解析工作台"
+  short_description: "统一处理文档转Markdown与结构化解析"
+  default_prompt: "Use $document-parsing-workbench to choose the right parsing mode and convert a document into Markdown or structured parsing outputs."
+
+policy:
+  allow_implicit_invocation: true
